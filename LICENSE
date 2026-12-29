@@ -1,0 +1,41 @@
+
+Tap **Commit changes**.
+
+### Step 3: Add the code file
+
+In your repo > **Add file** > **Create new file**
+Name it exactly: `main.py`
+
+Paste this:
+
+```python
+videos = []
+
+def add_video(title, views):
+    videos.append({"title": title, "views": views})
+    print(f"Added: {title} ({views} views)")
+
+def show_stats():
+    if not videos:
+        print("No videos yet. Add your first Free Fire video.")
+        return
+    
+    total_views = sum(v["views"] for v in videos)
+    average = total_views / len(videos)
+    
+    print("\n--- Creator Stats ---")
+    print(f"Total videos: {len(videos)}")
+    print(f"Total views: {total_views}")
+    print(f"Average views: {average:.0f}")
+    
+    if len(videos) >= 8:
+        print("Activity goal: Good - 8+ videos tracked")
+    else:
+        print(f"Activity goal: Add {8 - len(videos)} more videos to reach 8")
+
+# Example usage
+if __name__ == "__main__":
+    print("Free Fire Creator Toolkit")
+    add_video("Bermuda Ranked Gameplay", 1200)
+    add_video("Headshot Tips for Beginners", 850)
+    show_stats()
