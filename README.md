@@ -14,3 +14,4 @@ Many new SSA creators apply for the Creator Program but don't track their upload
 ## How to run
 ```bash
 python main.py
+ Built by an SSA creator, for SSA creators.
